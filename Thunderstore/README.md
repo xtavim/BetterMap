@@ -110,7 +110,7 @@ Then one section per biome, **Auto Pins - Meadows** through **Auto Pins - Ocean*
 
 ## Compatibility
 
-- Built against **Valheim 1.0** (build 25185596).
+- Built against **Valheim 1.0** (build 27032906).
 - Requires **BepInExPack Valheim 5.4.2350** or newer.
 - Install on both the client and the server. While **Lock Configuration** is enabled, the server decides what is allowed: the exploration radius, whether creatures, boats and carts are shown and how far, whether auto pins are on and how far they reach, and revealing traders. Everything else is each player's own, including which resources get auto pinned.
 - Finding your boats and carts anywhere in the world needs the mod on the server. Without it you still see the ones near you.

@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.1.1] - 2026-12-16
+
+### Fixed
+
+- **Black screen when joining a server** after the latest Valheim update. Thanks to [leighbee](https://github.com/leighbee).
+
 ## [1.1.0] - 2026-09-24
 
 ### Added
